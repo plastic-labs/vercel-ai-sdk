@@ -24,8 +24,12 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
 
+      - uses: oven-sh/setup-bun@v2
+
+      # Installs from bun.lock, as the release workflow does. An unlocked
+      # npm install resolves whatever is newest and can break on its own.
       - name: Install dependencies
-        run: npm install
+        run: bun install --frozen-lockfile
 
       - name: Typecheck
         run: npm run typecheck
