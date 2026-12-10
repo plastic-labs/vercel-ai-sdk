@@ -54,11 +54,11 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/plastic-labs/vercel-ai-sdk-package.git"
+    "url": "git+https://github.com/plastic-labs/vercel-ai-sdk.git"
   },
-  "homepage": "https://github.com/plastic-labs/vercel-ai-sdk-package#readme",
+  "homepage": "https://github.com/plastic-labs/vercel-ai-sdk#readme",
   "bugs": {
-    "url": "https://github.com/plastic-labs/vercel-ai-sdk-package/issues"
+    "url": "https://github.com/plastic-labs/vercel-ai-sdk/issues"
   },
   "engines": {
     "node": ">=18"
